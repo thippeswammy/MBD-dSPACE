@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 2,
+  "owner": "thippeswammy",
+  "repo": "MBD-dSPACE",
+  "updatedAt": "2026-12-12T14:50:13Z",
+  "items": [
+    {
+      "type": "video",
+      "src": "dspace_motor_control.mp4",
+      "poster": "dspace_motor_control.poster.webp",
+      "title": "dSPACE SCALEXIO Real-Time Motor Control (HIL)",
+      "width": 1280,
+      "height": 720,
+      "duration": 27.0,
+      "hasAudio": false
+    },
+    {
+      "type": "video",
+      "src": "dspace_car_hardware_demo.mp4",
+      "poster": "dspace_car_hardware_demo.poster.webp",
+      "title": "MATLAB/Simulink & dSPACE Vehicle Hardware Validation",
+      "width": 1280,
+      "height": 720,
+      "duration": 28.3,
+      "hasAudio": false
+    },
+    {
+      "type": "video",
+      "src": "dspace_car_keyboard_demo.mp4",
+      "poster": "dspace_car_keyboard_demo.poster.webp",
+      "title": "Real-Time Keyboard Vehicle Control & Telemetry Demo",
+      "width": 1280,
+      "height": 720,
+      "duration": 28.27,
+      "hasAudio": false
+    },
+    {
+      "type": "image",
+      "src": "dspace_simulink_controller_01.webp",
+      "title": "Simulink Vehicle Control Logic Architecture",
+      "width": 1400,
+      "height": 676,
+      "fit": "contain"
+    },
+    {
+      "type": "image",
+      "src": "dspace_simulink_controller_02.webp",
+      "title": "Closed-Loop SIL / HIL Subsystem & Bus Configuration",
+      "width": 1400,
+      "height": 676,
+      "fit": "contain"
+    },
+    {
+      "type": "image",
+      "src": "dspace_hardware_01.webp",
+      "title": "dSPACE Hardware-in-the-Loop Test Bench Setup",
+      "width": 1156,
+      "height": 867
+    },
+    {
+      "type": "image",
+      "src": "dspace_hardware_02.webp",
+      "title": "Vehicle Controller & Actuator Wiring Integration",
+      "width": 1156,
+      "height": 867
+    }
+  ]
+}
